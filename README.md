@@ -125,5 +125,3 @@ This project is licensed under the **MIT License** — feel free to use, modify,
 
 - Dataset by Raman Singh — [Movie Posters Dataset](https://www.kaggle.com/datasets/raman77768/movie-classifier)
 - Training notebook by Ruohong Yang — [Movie Classification Notebook](https://www.kaggle.com/code/ruohongyang/movie-classification)
-- Developed by **Sarah Rhem Adayal**
-
